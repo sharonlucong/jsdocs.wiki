@@ -4,8 +4,11 @@ Garbage collection is an **automatic memory management process** that operates i
 **Explaination:**
 an object is considered garbage collectable if there is zero reference point at this object.
 
+### Memory Leaks
+Memory leaks can be defined as memory that is not required by an application anymore that for some reason is not returned to the operating system or the pool of free memory. 
+
 ### Three types of JavaScript Leaks
-1. Accidental global variables
+**1. Accidental global variables**
 
 ```ts
 function foo(arg) {
@@ -27,7 +30,7 @@ One common cause for increased memory consumption in connection with globals are
 
 Solution: The simplest way to avoid this is to enforce `use strict` directive. Strict mode doesn’t allow you to use undeclared variables.
 
-2.  Closures (timers (setTimeout or setInterval).)
+**2.  Closures (timers (setTimeout or setInterval).)**
 
 Any object inside the timer will hold a reference in order to run that piece of code somewhere in the future without any problems.
 
@@ -48,7 +51,7 @@ var myObj = {
 ```
 
 
-3. Lingering DOM References to Removed Elements
+**3. Lingering DOM References to Removed Elements**
 
 A DOM element belongs to the DOM, but it also exists in the Object Graph Memory. For example:
 
@@ -64,10 +67,10 @@ trigger.addEventListener("click", function() {
 
 ### Ways to Identify Memory Leaks with Chrome DevTools
 
-1. Performance tab
+**1. Performance tab**
 
 (Click the basket case icon (it starts the garbage collection process manually.)) After stopping the recording, we can check if JS Heap return to the initial allocated memory value
 
-2. Snapshot compare (Memory tab)
+**2. Snapshot compare (Memory tab)**
 
 click `Take Heap Snapshot`  (take snapshots) and serch for detach and then check for the difference.
