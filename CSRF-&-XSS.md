@@ -20,3 +20,16 @@ an attacker must first find a way to inject a payload into a web page that the v
 - escape untrusted input strings
 - sanitize HTML input
 - don’t store private information in session cookies — session data is public, for the most part
+
+### CSRF (cross-site request forgery)
+**What is CSRF**
+
+At a high-level, the web browser is confused by an HTTP request that forges the identity of a legitimate user. A CSRF vulnerability causes the web application to process an **attacker-specified request** within the context of the victim's authenticated session. 
+
+**how to avoid - user perspective**
+- Logging off web applications when not in use
+- Securing usernames and passwords
+- Not allowing browsers to remember passwords
+- Avoiding simultaneously browsing while logged into an application
+
+**how to avoid - developer**
