@@ -9,6 +9,7 @@ HTTP is the protocol that allows for sending documents back and forth on the web
 > No matter how many times you send a PUT request, the results will be same.
 
 > Making a POST multiple times may result in multiple resources getting created on the server.
+- With `PUT`, you must always specify complete URI of the resource and if you want to update the resource, need to provide the full defined object (can't send a partial object to update partially)
 
 **Difference between GET and POST**
 - `GET` is idempotent, `POST` is not
