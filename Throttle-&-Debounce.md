@@ -45,7 +45,3 @@ var throttle = function(func, limit) {
     }
   }
 }
-
-```
-```
-
