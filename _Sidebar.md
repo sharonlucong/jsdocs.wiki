@@ -1,0 +1,4 @@
+# Algorithm
+- [isAnagram](isAnagram)
+
+# others
