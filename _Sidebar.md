@@ -3,6 +3,7 @@
 - [**Throttle & Debounce**](Throttle-&-Debounce)
 - [**Shuffle cards**](Shuffle-cards)
 - [**Serialization & De-serialization**](Serialization-&-De-Serialization)
+- [**Remove Duplicates from Sorted Array**](Remove-Duplicates-from-Sorted-Array)
 # Advanced Front-end
 - [**AJAX**](AJAX)
 - [**CommonJS & AMD**](CommonJS-&-AMD)
