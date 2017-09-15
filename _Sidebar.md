@@ -10,6 +10,8 @@
 - [**Shortest Unsorted Continuous Subarray**](Shortest-Unsorted-Continuous-Subarray)
 
 - [**Throttle & Debounce**](Throttle-&-Debounce)
+
+- [permutation tbd](Permutation-related-TBD)
 # Advanced Front-end
 - [**AJAX**](AJAX)
 - [**CommonJS & AMD**](CommonJS-&-AMD)
