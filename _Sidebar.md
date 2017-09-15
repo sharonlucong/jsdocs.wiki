@@ -3,6 +3,7 @@
 - [**Remove Duplicates from Sorted Array**](Remove-Duplicates-from-Sorted-Array)
 - [**Shuffle cards**](Shuffle-cards)
 - [**Serialization & De-serialization**](Serialization-&-De-Serialization)
+- [**Shortest Unsorted Continuous Subarray**](Shortest-Unsorted-Continuous-Subarray)
 - [**Throttle & Debounce**](Throttle-&-Debounce)
 # Advanced Front-end
 - [**AJAX**](AJAX)
