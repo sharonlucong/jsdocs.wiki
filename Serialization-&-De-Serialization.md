@@ -14,7 +14,7 @@ function serialization(root) {
   root.children.forEach(function(child){
     if (child) {
 
-      res += collect(child);
+      res += serialization(child);
     }
   
      res += ")";
