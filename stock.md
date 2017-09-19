@@ -14,7 +14,7 @@ if (arr[cur] - arr[prev] > diff) {
 ```
 
 股票2
-1. 设两个指针， prev, cur, 差值diff，结果res
+1. 设两个指针， prev, cur, 差值diff，结果sum
 2.
 ```ts
 if (arr[cur] - arr[prev] > diff) {
