@@ -11,6 +11,8 @@
 
 - [**Throttle & Debounce**](Throttle-&-Debounce)
 
+- [**Maximum Subarray**](Maximum-Subarray)
+
 - [permutation tbd](Permutation-related-TBD)
 # Advanced Front-end
 - [**AJAX**](AJAX)
