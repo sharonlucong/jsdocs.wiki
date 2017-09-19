@@ -7,6 +7,7 @@ Welcome to the jsdocs wiki!
 - [**Serialization & De-serialization**](Serialization-&-De-Serialization)
 - [**Shortest Unsorted Continuous Subarray**](Shortest-Unsorted-Continuous-Subarray)
 - [**Throttle & Debounce**](Throttle-&-Debounce)
+- [**Maximum Subarray**](Maximum-Subarray)
 - [permutation tbd](Permutation-related-TBD)
 # Advanced Front-end
 - [**AJAX**](AJAX)
