@@ -14,6 +14,7 @@
 - [**Maximum Subarray**](Maximum-Subarray)
 
 - [permutation tbd](Permutation-related-TBD)
+- [股票](stock)
 # Advanced Front-end
 - [**AJAX**](AJAX)
 - [**CommonJS & AMD**](CommonJS-&-AMD)
