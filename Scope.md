@@ -1,0 +1,1 @@
+Javascript doesn’t have block statement scope, rather, a variable declared within a block is local to the function (or global scope) that the block resides within.
