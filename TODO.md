@@ -2,7 +2,7 @@
 - [ ] why you want to prevent event bubbling, event delegation.
 - [ ] difference between prototype inheritance and classical inheritance
 - [ ] search in rotated/sorted array
-- [ ] isomorphic string
+- [x] isomorphic string
 - [ ] http://www.linkedin.com?q1=v1&q2=v2
 写一个函数提取query string，返回. 1point 3acres 璁哄潧
 {q1: 'v1', q2: 'v2'}
