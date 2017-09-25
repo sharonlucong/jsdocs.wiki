@@ -46,3 +46,4 @@ why you want to prevent event bubbling, event delegation.
 
 given a tree structrue {'s1':'([])','s2:{s3:'{[(]}'}','s4':''}, 判断这个given tree是否是valid tree（即里面的元素都是valid parentheses）
 dom  操作
+transform: translate(-50%, -50%);
