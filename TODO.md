@@ -1,4 +1,4 @@
-- [ ] css preprocessor benefits pros,cons
+- [x] css preprocessor benefits pros,cons
 - [ ] why you want to prevent event bubbling, event delegation.
 - [ ] difference between prototype inheritance and classical inheritance
 - [ ] search in rotated/sorted array
