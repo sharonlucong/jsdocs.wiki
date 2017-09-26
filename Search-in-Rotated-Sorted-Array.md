@@ -40,3 +40,41 @@ var search = function(nums, target) {
     return -1;
 };
 ```
+
+如果数组里有重复元素
+```js
+var search = function(nums, target) {
+    if (nums.length === 0) return -1;
+    
+    var start = 0;
+    var end = nums.length-1;
+    
+    while (start <= end) {
+        var mid = Math.floor((start + end) / 2);
+        if (target === nums[mid]) {
+            return mid;
+        }
+        if (nums[start] < nums[mid]) {
+            if (target >= nums[start] && target < nums[mid]) {
+                end = mid -1;
+            }
+            else {
+                start = mid + 1;
+            }
+        }
+        else if (nums[start] > nums[mid]){
+            if (target > nums[mid] && target <= nums[end]) {
+                start = mid+1;
+            }
+            else {
+                end = mid - 1;
+            }
+        }
+        else {
+          start++; //不同的地方
+        }
+    }
+    
+    return -1;
+};
+```
