@@ -1,7 +1,7 @@
 - [x] css preprocessor benefits pros,cons
 - [ ] why you want to prevent event bubbling, event delegation.
 - [ ] difference between prototype inheritance and classical inheritance
-- [ ] search in rotated/sorted array
+- [x] search in rotated/sorted array
 - [x] isomorphic string
 - [ ] http://www.linkedin.com?q1=v1&q2=v2
 写一个函数提取query string，返回. 1point 3acres 璁哄潧
@@ -16,6 +16,8 @@ followup 1: http://example.com/over/there?name=ferret&name=tom&id=1 parse完后�
 followup 2: 如果url是encode,要先decode 
 - [ ] 
 Lowest Common Ancestor
+
+
 Asynchronously iterate through a list (要用到promise，务必把promise的知识复习一下)
 
 - [ ] 写一个类似于点赞功能的ui，点赞之后旁边的数字+1，取消之后-1
