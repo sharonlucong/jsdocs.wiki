@@ -23,6 +23,8 @@ theString.search(/Test[0-9]+/); // 6
 ```
 
 ---
+#### Parse URL
+
 `http://www.example.com?q1=v1&q2=v2`
 ```js
 function parseUrl(url) {
