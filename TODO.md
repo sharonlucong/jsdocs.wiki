@@ -3,7 +3,7 @@
 - [ ] difference between prototype inheritance and classical inheritance
 - [x] search in rotated/sorted array
 - [x] isomorphic string
-- [ ] http://www.linkedin.com?q1=v1&q2=v2
+- [x] http://www.linkedin.com?q1=v1&q2=v2
 写一个函数提取query string，返回. 1point 3acres 璁哄潧
 {q1: 'v1', q2: 'v2'}
 有点坑，需要考虑没query string，或者有fragement的情况http://www.linkedin.com?q1=v1&q2=v2#xxx
