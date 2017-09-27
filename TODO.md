@@ -45,7 +45,7 @@ Reverse double linked list
 - [x] flex
 - [ ] arial-
 - [ ] Given a staircase, you can jump 1, or 2, or 3 steps each time, how many ways you can jump to N level staircase  
-difference between prototype inheritance and classical inheritance
+
 
 
 
