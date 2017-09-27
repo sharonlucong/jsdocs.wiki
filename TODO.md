@@ -40,9 +40,9 @@ Reverse double linked list
 怎么加 click在 这些button上 哎 基础不好是硬伤
 
 - [ ] dom  操作
-- [ ] transform: translate(-50%, -50%);
+- [x] transform: translate(-50%, -50%);
 - [ ] people you may know (infinite scroll?) 
-- [ ] flex
+- [x] flex
 - [ ] arial-
 - [ ] Given a staircase, you can jump 1, or 2, or 3 steps each time, how many ways you can jump to N level staircase  
 difference between prototype inheritance and classical inheritance
