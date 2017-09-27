@@ -1,0 +1,3 @@
+- `<a href="#">link</a>` : adds # to the browser url and jumps to the top of the page.
+- `<a href="javascript:void(0);">link</a>` : "ignores the click"
+- `<a href="#" onclick="return false;">link</a>` : ignores the href
