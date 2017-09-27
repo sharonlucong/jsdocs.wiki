@@ -29,3 +29,22 @@ $.ajax({
     alert( "The request is complete!" );
   });
 ```
+
+---
+
+For dynamically generated elements
+
+```js
+$('#staticDiv').on('click', 'yourSelector', function() {
+  //do something
+});
+```
+
+- `$('...').click(function() {});`
+- `$('...').dblclick(function(){});`
+- `$('...').mouseenter(function(){});`
+- `$('...').mouseleave(function(){});`
+- `$('...').mousedown(function(){});`
+- `mouseup()`
+- `hover()`
+- `focus()`
