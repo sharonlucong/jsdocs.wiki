@@ -2,19 +2,14 @@
 // Using the core $.ajax() method
 $.ajax({
     // The URL for the request
-    url: "post.php",
- 
+    url: "post.php", 
     // The data to send (will be converted to a query string)
-    data: {
-        id: 123
-    },
- 
+    data: { id: 123 },
     // Whether this is a POST or GET request
     type: "GET",
- 
     // The type of data we expect back
     dataType : "json",
-})
+  })
   // Code to run if the request succeeds (is done);
   // The response is passed to the function
   .done(function( json ) {
