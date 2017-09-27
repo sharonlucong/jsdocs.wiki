@@ -1,5 +1,5 @@
 - [x] css preprocessor benefits pros,cons
-- [ ] why you want to prevent event bubbling, event delegation.
+- [x] why you want to prevent event bubbling, event delegation.
 - [x] difference between prototype inheritance and classical inheritance
 - [x] search in rotated/sorted array
 - [x] isomorphic string
