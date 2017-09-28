@@ -12,7 +12,9 @@ Welcome to the jsdocs wiki!
 # Advanced Front-end
 - [**AJAX**](AJAX)
 - [**Accessibility**](Accessibility)
-- [**Bubbling-&-Capturing-&-Event-Delegation**](Bubbling & Capturing & Event Delegation)
+- [**Bubbling & Capturing & Event Delegation**](Bubbling-&-Capturing-&-Event-Delegation)
+- [**CSS: Preprocessors**](CSS-Pre-processors)
+- [**CSS: Clear Floats**](CSS:-Clear-Floats)
 - [**CommonJS & AMD**](CommonJS-&-AMD)
 - [**CORS**](CORS)
 - [**CSRF & XSS**](CSRF-&-XSS)
