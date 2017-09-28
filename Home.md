@@ -18,7 +18,7 @@ Welcome to the jsdocs wiki!
 - [**Memory Leaks and Garbage Collection**](Memory-Leaks-and-Garbage-Collection)
 - [**SEO Friendly**](SEO-Friendly)
 - [**Ways to load website faster**](Ways-to-make-website-load-faster)
-
+- [People u may know](People-you-may-know)
 ### DOM
 - [**document.createDocumentFragment()**](DocumentFragment)
 - [**Infinit Scroll**](Infinite-Scroll)
