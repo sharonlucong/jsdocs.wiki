@@ -1,3 +1,5 @@
+# Home
+- [**home**](https://github.com/sharonlucong/jsdocs/wiki)
 # Algorithm
 - [**isAnagram**](isAnagram)
 
