@@ -24,6 +24,7 @@ Welcome to the jsdocs wiki!
 - [**Infinit Scroll**](Infinite-Scroll)
 - [**Prevent href**](prevent-href)
 - [**Traverse DOM & isDescendant**](Traverse-DOM-&-isDescendant)
+- [**JS: AddClass**](/JavaScript---Add-Class-(simulates-JQuery-one))
 
 ### JS
 - [**Asynchronously iterate through a list**](Asynchronously-iterate-through-a-list)
