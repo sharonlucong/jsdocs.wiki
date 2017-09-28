@@ -11,6 +11,8 @@ Welcome to the jsdocs wiki!
 - [permutation tbd](Permutation-related-TBD)
 # Advanced Front-end
 - [**AJAX**](AJAX)
+- [**Accessibility**](Accessibility)
+- [**Bubbling-&-Capturing-&-Event-Delegation**](Bubbling & Capturing & Event Delegation)
 - [**CommonJS & AMD**](CommonJS-&-AMD)
 - [**CORS**](CORS)
 - [**CSRF & XSS**](CSRF-&-XSS)
