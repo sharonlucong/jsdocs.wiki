@@ -20,6 +20,7 @@ Welcome to the jsdocs wiki!
 - [**SEO Friendly**](SEO-Friendly)
 - [**Ways to load website faster**](Ways-to-make-website-load-faster)
 - [People u may know](People-you-may-know)
+- [callback hell](CALLBACK-&&-CALLBACK-HELL)
 ### DOM
 - [**document.createDocumentFragment()**](DocumentFragment)
 - [**Infinit Scroll**](Infinite-Scroll)
