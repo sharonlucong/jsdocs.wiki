@@ -8,6 +8,7 @@ Welcome to the jsdocs wiki!
 - [**CSS: Clear Floats**](Clear-Floats)
 - [**CSS: Flexbox**](CSS-Flexbox)
 - [**CSS: Customize the Default Bootstrap Style**](Customize-the-Default-Bootstrap-Style)
+- [**CSS: How to make div not larger than its content**](CSS:-How-to-make-div-not-larger-than-its-contents)
 - [**Classical Inheritance & Prototypal Inheritance**](Prototypal-Inheritance-vs-Classical-Inheritance)
 - [**Client-side rendering vs Server-side rendering**](Client-side-rendering-vs-Server-side-rendering)
 - [**CommonJS & AMD**](CommonJS-&-AMD)
