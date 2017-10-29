@@ -20,7 +20,7 @@ Welcome to the jsdocs wiki!
 - [**Memory Leaks and Garbage Collection**](Memory-Leaks-and-Garbage-Collection)
 - [**SEO Friendly**](SEO-Friendly)
 - [**Ways to load website faster**](Ways-to-make-website-load-faster)
-- [**Parse URL**](Parse-URL)
+- [**Parse URL**](Parse-URL) ***
 - [People u may know](People-you-may-know)
 - [callback hell](CALLBACK-&&-CALLBACK-HELL)
 ### DOM
