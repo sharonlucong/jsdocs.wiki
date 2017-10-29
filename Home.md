@@ -24,7 +24,7 @@ Welcome to the jsdocs wiki!
 - [People u may know](People-you-may-know)
 - [callback hell](CALLBACK-&&-CALLBACK-HELL)
 ### DOM
-- [**document.createDocumentFragment()**](DocumentFragment)
+- [**document.createDocumentFragment()**](DocumentFragment) ***
 - [**Infinit Scroll**](Infinite-Scroll)
 - [**Prevent href**](prevent-href)
 - [**Traverse DOM & isDescendant**](Traverse-DOM-&-isDescendant)
