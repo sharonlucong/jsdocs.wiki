@@ -38,6 +38,7 @@ Welcome to the jsdocs wiki!
 - [**Parse URL**](Parse-URL)
 
 ### Algorithm
+- [**Group By**](JS-GroupBy) ***
 - [**isAnagram**](isAnagram)
 - [**Roman number to number/ number to Roman**](roman-numeral-to-number)
 - [**Remove Duplicates from Sorted Array**](Remove-Duplicates-from-Sorted-Array)
