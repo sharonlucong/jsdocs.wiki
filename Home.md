@@ -27,7 +27,7 @@ Welcome to the jsdocs wiki!
 - [**document.createDocumentFragment()**](DocumentFragment) ***
 - [**Infinit Scroll**](Infinite-Scroll)
 - [**Prevent href**](prevent-href)
-- [**Traverse DOM & isDescendant**](Traverse-DOM-&-isDescendant)
+- [**Traverse DOM & isDescendant**](Traverse-DOM-&-isDescendant) ***
 - [**JS: AddClass**](/JavaScript---Add-Class-(simulates-JQuery-one))
 
 ### JS
