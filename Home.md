@@ -10,7 +10,7 @@ Welcome to the jsdocs wiki!
 - [**CSS: Customize the Default Bootstrap Style**](Customize-the-Default-Bootstrap-Style)
 - [**CSS: How to make div not larger than its content**](How-to-make-div-not-larger-than-its-contents)
 - [**Classical Inheritance & Prototypal Inheritance**](Prototypal-Inheritance-vs-Classical-Inheritance)
-- [**Client-side rendering vs Server-side rendering**](Client-side-rendering-vs-Server-side-rendering)
+- [**Client-side rendering vs Server-side rendering**](Client-side-rendering-vs-Server-side-rendering) ***
 - [**CommonJS & AMD**](CommonJS-&-AMD)
 - [**CORS**](CORS)
 - [**CSRF & XSS**](CSRF-&-XSS)
