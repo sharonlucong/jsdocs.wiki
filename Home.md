@@ -14,7 +14,7 @@ Welcome to the jsdocs wiki!
 - [**CommonJS & AMD**](CommonJS-&-AMD)
 - [**CORS**](CORS)
 - [**CSRF & XSS**](CSRF-&-XSS)
-- [**HTTP & REST**](HTTP-&-REST)
+- [**HTTP & REST**](HTTP-&-REST) ***
 - [**Promise vs Callbacks**](Promise-vs-Callbacks)
 - [**JavaScript: Scope**](Scope)
 - [**Memory Leaks and Garbage Collection**](Memory-Leaks-and-Garbage-Collection)
@@ -25,7 +25,7 @@ Welcome to the jsdocs wiki!
 - [callback hell](CALLBACK-&&-CALLBACK-HELL)
 ### DOM
 - [**document.createDocumentFragment()**](DocumentFragment) ***
-- [**Infinit Scroll**](Infinite-Scroll)
+- [**Infinit Scroll**](Infinite-Scroll) ***
 - [**Prevent href**](prevent-href)
 - [**Traverse DOM & isDescendant**](Traverse-DOM-&-isDescendant) ***
 - [**JS: AddClass**](/JavaScript---Add-Class-(simulates-JQuery-one))
