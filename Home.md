@@ -45,6 +45,6 @@ Welcome to the jsdocs wiki!
 - [**Shuffle cards**](Shuffle-cards)
 - [**Serialization & De-serialization**](Serialization-&-De-Serialization)
 - [**Shortest Unsorted Continuous Subarray**](Shortest-Unsorted-Continuous-Subarray)
-- [**Throttle & Debounce**](Throttle-&-Debounce)
+- [**Throttle & Debounce**](Throttle-&-Debounce) ***
 - [**Maximum Subarray**](Maximum-Subarray)
 - [permutation tbd](Permutation-related-TBD)
