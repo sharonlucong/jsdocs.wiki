@@ -25,6 +25,7 @@ Welcome to the jsdocs wiki!
 - [callback hell](CALLBACK-&&-CALLBACK-HELL)
 - [**Auto complete**](Auto-complete) ***
 - [**Cache promise**](Cache-promise) ***
+- [**点赞功能**](点赞功能)
 ### DOM
 - [**document.createDocumentFragment()**](DocumentFragment) ***
 - [**Infinit Scroll**](Infinite-Scroll) ***
