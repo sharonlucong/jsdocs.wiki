@@ -24,6 +24,7 @@ Welcome to the jsdocs wiki!
 - [People u may know](People-you-may-know)
 - [callback hell](CALLBACK-&&-CALLBACK-HELL)
 - [**Auto complete**](Auto-complete) ***
+- [**Cache promise**](Cache-promise) ***
 ### DOM
 - [**document.createDocumentFragment()**](DocumentFragment) ***
 - [**Infinit Scroll**](Infinite-Scroll) ***
