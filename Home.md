@@ -39,6 +39,7 @@ Welcome to the jsdocs wiki!
 
 ### Algorithm
 - [**Group By**](JS-GroupBy) ***
+- [**Find Common Ancestor**](Find-Common-Ancestor)***
 - [**isAnagram**](isAnagram)
 - [**Roman number to number/ number to Roman**](roman-numeral-to-number)
 - [**Remove Duplicates from Sorted Array**](Remove-Duplicates-from-Sorted-Array)
