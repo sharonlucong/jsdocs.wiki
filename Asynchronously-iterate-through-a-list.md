@@ -28,3 +28,38 @@ async function printFiles () {
     }
 })();
 ```
+
+---
+
+```js
+function asynchFunc(n, fn) {
+    setTimeout(fn, n);
+}
+
+function processItems(items) {
+    var i = 0,
+        length = items.length,
+        fn = function() {
+            if(i < length) {
+                console.log(items[i]);
+                asynchFunc(items[i], fn);
+                i++;
+            }
+        };
+    
+    fn();
+}
+
+processItems([1000,2000,3000,4000,5000]);
+```
+
+---
+
+If `asyncFunc` returns a promise
+```js
+function processItems(items) {
+  return items.reduce((promise, item) => {
+    return promise.then(() => asyncFunc(item));
+  }, Promise.resolve());
+}
+```
