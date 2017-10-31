@@ -23,6 +23,7 @@ Welcome to the jsdocs wiki!
 - [**Parse URL**](Parse-URL) ***
 - [People u may know](People-you-may-know)
 - [callback hell](CALLBACK-&&-CALLBACK-HELL)
+- [**Auto complete**](Auto-complete) ***
 ### DOM
 - [**document.createDocumentFragment()**](DocumentFragment) ***
 - [**Infinit Scroll**](Infinite-Scroll) ***
