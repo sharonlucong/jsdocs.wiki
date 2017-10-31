@@ -1,0 +1,17 @@
+```html
+<input type="text" id="ajax" list="json-datalist" placeholder="e.g. datalist">
+<datalist id="json-datalist">
+  <option value="HTML">
+  <option value="CSS">
+  <option value="JavaScript">
+  <option value="Java">
+  <option value="Ruby">
+  <option value="PHP">
+  <option value="Go">
+  <option value="Erlang">
+  <option value="Python">
+  <option value="C">
+  <option value="C#">
+  <option value="C++">
+</datalist>
+```
