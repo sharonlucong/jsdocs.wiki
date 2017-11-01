@@ -63,3 +63,24 @@ function processItems(items) {
   }, Promise.resolve());
 }
 ```
+
+---
+
+```js
+var jobs = [11, 12, 14, 15];
+function doTheJob() {
+    if (jobs.length === 0) {
+        alert('All jobs are done now.');
+        complete();
+        return;
+    }
+
+    var job_Id = jobs.pop();
+    $.ajax({
+        url: "/DoTheJob",
+        complete: function () {
+            doTheJob();
+        }
+    });
+};
+```
