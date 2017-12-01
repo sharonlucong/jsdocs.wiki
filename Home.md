@@ -1,5 +1,7 @@
 Welcome to the jsdocs wiki!
 
+[**QuickLink**](MS-ALG-LIST)
+
 ### Advanced Front-end
 - [**AJAX**](AJAX)
 - [**Accessibility**](Accessibility)
