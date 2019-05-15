@@ -1,0 +1,1 @@
+- Observer Pattern: A subject which maintains a list of observers and notifies them automatically of any state changes(calling one of their methods)
