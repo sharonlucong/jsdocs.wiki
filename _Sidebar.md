@@ -26,3 +26,5 @@
 - [**Memory Leaks and Garbage Collection**](Memory-Leaks-and-Garbage-Collection)
 - [**SEO Friendly**](SEO-Friendly)
 - [**Ways to load website faster**](Ways-to-make-website-load-faster)
+# 2019
+- [**Pub & Sub Implementation**](Pub-&-Sub-Implementation)
