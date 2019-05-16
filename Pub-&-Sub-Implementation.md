@@ -34,3 +34,57 @@ var events = {
   }
 };
 ```
+
+- Pub/Sub
+```ts
+var pubsub = {};
+
+(function(q){
+var topics = {};
+var uid = -1;
+
+q.subscribe = function(topic, fn) {
+  if (topics[topic] != null) {
+    topics[topic] = [];
+  }
+
+  var token = (++uid).toString();
+  topics[topic].push({
+    token: token,
+    fn: fn
+  });
+
+  return token;
+};
+
+q.publish = function(topic, data){
+  if (!topics[topic]) {
+    return false;
+  }
+
+  setTimeout(function(){
+    topics[topic].forEach(function(subscriber) {
+       subscriber.fn(data);
+    });
+  }, 0);
+  
+  return true;
+};
+
+q.unsubscribe = function() {
+        for (var m in topics) {
+            if (topics[m]) {
+                for (var i = 0, j = topics[m].length; i < j; i++) {
+                    if (topics[m][i].token === token) {
+                        topics[m].splice(i, 1);
+                        return token;
+                    }
+                }
+            }
+        }
+        return false;
+};
+
+})(pubsub)
+
+```
