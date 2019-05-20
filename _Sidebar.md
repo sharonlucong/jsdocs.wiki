@@ -28,3 +28,5 @@
 - [**Ways to load website faster**](Ways-to-make-website-load-faster)
 # 2019
 - [**Pub & Sub Implementation**](Pub-&-Sub-Implementation)
+- [**Understand Reduce Function**](Understand-Reduce-Funciton)
+- [**Flatten an array**](Flatten-an-array)
